@@ -54,6 +54,9 @@ markdown_extensions:
   - toc:
       permalink: true
   - pymdownx.details
+  - pymdownx.keys
+  - pymdownx.tasklist:
+      custom_checkbox: true
   - pymdownx.superfences
   - pymdownx.tabbed:
       alternate_style: true
@@ -67,6 +70,7 @@ nav:
   - Как купить: how-to-buy.md
   - Инструкции:
       - instructions/index.md
+      - Подключение по ссылке на оплату: instructions/payment-link.md
       - Пример инструкции: instructions/example.md
   - Вопросы и ответы: faq.md
   - Контакты: contacts.md
