@@ -51,3 +51,24 @@
   .md-typeset h2 { font-size: 1.2rem; }
   .md-typeset img { border-radius: 10px; }
 }
+
+/* карточка-ссылка: [**Название**<br>site.com](https://...){ .link-card } */
+.md-typeset a.link-card {
+  display: block;
+  margin: .8rem 0; padding: .9rem 2.6rem .9rem 3.2rem;
+  border: 1px solid var(--md-default-fg-color--lightest); border-radius: 10px;
+  color: var(--md-default-fg-color); line-height: 1.45; position: relative;
+  text-decoration: none; transition: border-color .15s, background .15s;
+}
+.md-typeset a.link-card::before {
+  content: "🔗"; font-size: 1.2rem; position: absolute; left: 1.1rem; top: 50%; transform: translateY(-50%);
+}
+.md-typeset a.link-card::after {
+  content: "›"; position: absolute; right: 1.1rem; top: 50%; transform: translateY(-50%);
+  font-size: 1.4rem; color: var(--md-default-fg-color--light);
+}
+.md-typeset a.link-card:hover {
+  border-color: var(--md-accent-fg-color); background: var(--md-default-fg-color--lightest);
+}
+.md-typeset a.link-card strong { font-weight: 600; }
+.md-typeset a.link-card small, .md-typeset a.link-card .site { color: var(--md-default-fg-color--light); }
