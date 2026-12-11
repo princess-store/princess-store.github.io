@@ -1,7 +1,7 @@
 site_name: Princess Store
 site_description: Документация и инструкции Princess Store
-site_url: https://pabloescobar15416.github.io/princess-store/
-repo_url: https://github.com/pabloescobar15416/princess-store
+site_url: https://princess-store.github.io/
+repo_url: https://github.com/princess-store/princess-store.github.io
 edit_uri: edit/main/docs/
 
 theme:
