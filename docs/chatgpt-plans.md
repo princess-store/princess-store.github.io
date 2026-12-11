@@ -11,11 +11,11 @@
 
 ## Какие модели доступны в обычном чате ChatGPT
 
-| Подписка | Модели в чате |
+| Подписка | Модели |
 |---|---|
-| **Go** | GPT-5.6 Luna — обычные ответы и режим Think. GPT-5.6 Sol и Pro-модели не входят |
-| **Plus** | GPT-5.6 Sol; по мере обновления — GPT-6 в режимах Instant, Medium и High. Extra High и Pro-модели не входят |
-| **Pro** | Всё из Plus + Extra High, GPT-5.6 Sol Pro, GPT-6 Pro / Astra (где доступны) |
+| **Go** | GPT-5.6 Luna<br>GPT-5.6 Luna Think |
+| **Plus** | GPT-5.6 Sol<br>GPT-6 Instant<br>GPT-6 Medium<br>GPT-6 High |
+| **Pro** | GPT-5.6 Sol<br>GPT-6 Instant<br>GPT-6 Medium<br>GPT-6 High<br>Extra High<br>GPT-5.6 Sol Pro<br>GPT-6 Pro<br>GPT-6 Astra |
 
 ## Что входит в каждую подписку
 
@@ -103,8 +103,8 @@ Codex — помощник для работы с кодом: пишет и ме
 
 | Подписка | Модели |
 |---|---|
-| **Go** | Ограниченно — GPT-5.6 Terra; GPT-6 Luna — в приложении для компьютера по мере внедрения. GPT-6.1 Sol на старте не входит |
-| **Plus и Pro** | GPT-6.1 Sol, GPT-6 Sol, GPT-6 Luna, GPT-6 Astra (где доступны). В переходный период — также GPT-5.6 Sol, GPT-5.6 Terra, GPT-5.6 Luna |
+| **Go** | GPT-5.6 Terra<br>GPT-6 Luna |
+| **Plus и Pro** | GPT-6.1 Sol<br>GPT-6 Sol<br>GPT-6 Luna<br>GPT-6 Astra<br>GPT-5.6 Sol<br>GPT-5.6 Terra<br>GPT-5.6 Luna |
 
 Для чего какая модель:
 
