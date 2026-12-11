@@ -40,6 +40,9 @@ theme:
     - content.code.copy
     - content.tabs.link
 
+hooks:
+  - hooks/link_cards.py
+
 extra_css:
   - stylesheets/extra.css
 
