@@ -66,11 +66,4 @@ markdown_extensions:
 
 # Меню сайта. Чтобы добавить страницу: создай .md файл в docs/ и допиши строку сюда.
 nav:
-  - Главная: index.md
-  - Как купить: how-to-buy.md
-  - Инструкции:
-      - instructions/index.md
-      - Подключение по ссылке на оплату: instructions/payment-link.md
-      - Пример инструкции: instructions/example.md
-  - Вопросы и ответы: faq.md
-  - Контакты: contacts.md
+  - Подключение по ссылке на оплату сервисов: index.md
