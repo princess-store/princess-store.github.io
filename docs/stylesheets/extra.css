@@ -1,0 +1,18 @@
+:root {
+  --md-primary-fg-color: #e0559b;
+  --md-primary-fg-color--light: #f08cbf;
+  --md-primary-fg-color--dark: #b83a7a;
+  --md-accent-fg-color: #9c4dcc;
+}
+
+.md-header, .md-tabs {
+  background: linear-gradient(90deg, #e0559b 0%, #9c4dcc 100%);
+}
+
+.md-typeset .grid.cards > ul > li {
+  border-radius: 14px;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.md-typeset .grid.cards > ul > li:hover {
+  transform: translateY(-2px);
+}

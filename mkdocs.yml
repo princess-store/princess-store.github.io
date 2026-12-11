@@ -1,0 +1,72 @@
+site_name: Princess Store
+site_description: Документация и инструкции Princess Store
+site_url: https://pabloescobar15416.github.io/princess-store/
+repo_url: https://github.com/pabloescobar15416/princess-store
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: ru
+  icon:
+    logo: material/crown
+    repo: material/github
+  favicon: images/favicon.svg
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: pink
+      accent: purple
+      toggle:
+        icon: material/weather-night
+        name: Тёмная тема
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: pink
+      accent: purple
+      toggle:
+        icon: material/weather-sunny
+        name: Светлая тема
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+    - content.code.copy
+    - content.tabs.link
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search:
+      lang: ru
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+# Меню сайта. Чтобы добавить страницу: создай .md файл в docs/ и допиши строку сюда.
+nav:
+  - Главная: index.md
+  - Как купить: how-to-buy.md
+  - Инструкции:
+      - instructions/index.md
+      - Пример инструкции: instructions/example.md
+  - Вопросы и ответы: faq.md
+  - Контакты: contacts.md
