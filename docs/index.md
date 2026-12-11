@@ -1,8 +1,3 @@
----
-hide:
-  - navigation
----
-
 # Подключение по ссылке на оплату сервисов:
 
 Подходит для Kimi, SuperGrok, Cursor, Midjourney, Suno, Runway, Perplexity, Kling и других сервисов, если при заказе договорились о подключении **по ссылке на оплату**.

@@ -67,4 +67,8 @@ markdown_extensions:
 
 # Меню сайта. Чтобы добавить страницу: создай .md файл в docs/ и допиши строку сюда.
 nav:
-  - Подключение по ссылке на оплату сервисов: index.md
+  - index.md
+  - chatgpt-plans.md
+  - instruction-1.md
+  - instruction-2.md
+  - instruction-3.md
