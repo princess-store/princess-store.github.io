@@ -40,7 +40,7 @@ https://chromewebstore.google.com/detail/claude-session-key/ppofmhjkjfinjpidlide
 
 Путь проверен по предоставленному скриншоту и [официальной справке Claude](https://support.claude.com/en/articles/13198485-enforce-network-level-access-control-with-tenant-restrictions) .
 
-# Как получить SessionKey :
+## Как получить SessionKey :
 ## Выполните 4 шага, чтобы скопировать sessionKey Claude из браузера.
 
 ## 1. Откройте и войдите в Claude
@@ -67,10 +67,8 @@ https://chromewebstore.google.com/detail/claude-session-key/ppofmhjkjfinjpidlide
 
 
 ## Скопируйте sessionKey
-
-## Найдите sessionKey, скопируйте полное значение (начинается с sk-ant-sid...)
-
-## и отправьте ее в личные сообщения на Avito.
+Найдите sessionKey, скопируйте полное значение (начинается с sk-ant-sid...)
+и отправьте ее в личные сообщения на Avito.
 
 
 <img width="1200" height="546" alt="image" src="https://github.com/user-attachments/assets/ebd42bbc-be43-41f2-be7e-15fb0a85db29" />
