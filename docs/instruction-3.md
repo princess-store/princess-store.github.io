@@ -35,7 +35,7 @@ https://myaccount.google.com/family/details
 Gemini Gateway:
 https://bullshit.services/g3m
 
-  # ВИДЕО ИНСТРУКЦИЯ. ОЧЕНЬ ВАЖНО: 
+# ВИДЕО ИНСТРУКЦИЯ. ОЧЕНЬ ВАЖНО: 
  Чтобы получить 6-ти значный код, нужно вставить код из 32-х знаков который вы получили в приложение Google Authenticator
  https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en-US
  ЛИБО, на сайте https://2fa.fun/ 
