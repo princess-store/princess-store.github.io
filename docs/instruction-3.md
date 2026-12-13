@@ -38,13 +38,14 @@ Gemini Gateway:
 
 https://bullshit.services/g3m
 
- ## ВИДЕО ИНСТРУКЦИЯ
- ## ОЧЕНЬ ВАЖНО: чтобы получить 6-ти значный код, нужно вставить код из 32-х знаков который вы получили в приложение Google Authenticator
- ## https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en-US
- ## ЛИБО, на сайте https://2fa.fun/ 
- ## ДЛЯ ПОДКЛЮЧЕНИЯ ТРЕБУЕТСЯ именно код из 32-х знаков, а 6-ти значный код требуется для создания аунтефикатора. 
+ # ВИДЕО ИНСТРУКЦИЯ
+ # ОЧЕНЬ ВАЖНО: 
+ Чтобы получить 6-ти значный код, нужно вставить код из 32-х знаков который вы получили в приложение Google Authenticator
+ https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en-US
+ ЛИБО, на сайте https://2fa.fun/ 
+ ДЛЯ ПОДКЛЮЧЕНИЯ ТРЕБУЕТСЯ именно код из 32-х знаков, а 6-ти значный код требуется для создания аунтефикатора. 
+<video controls playsinline style="max-width:100%" src="[https://github.com/user-attachments/assets/f98ee1b3-883e-4c88-9831-b2f3ca25249f]"></video>
 
-https://github.com/user-attachments/assets/f98ee1b3-883e-4c88-9831-b2f3ca25249f
 
 
 # Инструкция на подписки которые подключаются по CDK ключу на 1 месяц с полной гарантией:
