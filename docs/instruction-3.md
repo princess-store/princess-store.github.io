@@ -22,31 +22,26 @@
 либо выдаем ключ и вы уже сами подключаете попдиску.
 ## Все необходимые ссылки для подключения:
 Безопасность Google:
-
 https://myaccount.google.com/security
 
 Настройка Authenticator:
-
 https://myaccount.google.com/two-step-verification/authenticator
 
 Платежи Google:
-
 https://pay.google.com/payments/home#/settings
 
 Семейная группа:
-
 https://myaccount.google.com/family/details
 
 Gemini Gateway:
-
 https://bullshit.services/g3m
 
- # ВИДЕО ИНСТРУКЦИЯ
- # ОЧЕНЬ ВАЖНО: 
+  # ВИДЕО ИНСТРУКЦИЯ. ОЧЕНЬ ВАЖНО: 
  Чтобы получить 6-ти значный код, нужно вставить код из 32-х знаков который вы получили в приложение Google Authenticator
  https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en-US
  ЛИБО, на сайте https://2fa.fun/ 
  ДЛЯ ПОДКЛЮЧЕНИЯ ТРЕБУЕТСЯ именно код из 32-х знаков, а 6-ти значный код требуется для создания аунтефикатора. 
+ 
 <video controls playsinline style="max-width:100%" src="/g3m-redeem-guide-ru-complete.mp4"></video>
 
 
