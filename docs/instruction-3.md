@@ -47,7 +47,7 @@ https://bullshit.services/g3m
  https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en-US
  ЛИБО, на сайте https://2fa.fun/ 
  ДЛЯ ПОДКЛЮЧЕНИЯ ТРЕБУЕТСЯ именно код из 32-х знаков, а 6-ти значный код требуется для создания аунтефикатора. 
-<video controls playsinline style="max-width:100%" src="/video.mp4"></video>
+<video controls playsinline style="max-width:100%" src="/g3m-redeem-guide-ru-complete.mp4"></video>
 
 
 
