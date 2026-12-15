@@ -33,6 +33,6 @@
 <img width="670" height="389" alt="image" src="https://github.com/user-attachments/assets/259b5ec0-aaf5-43e8-ba68-e1512f7af009" />
 
 ## Видео инструкция 
-<video src="/videos/cookie-guide-ru-sharp.mp4" controls width="100%"></video>
+<video src="/cookie-guide-ru-sharp.mp4" controls width="100%"></video>
 #   !!!!! Не отключайте свой профиль платёжной системы Google после обновления, иначе вы можете потерять подписку.
    Если вы хотите добавить больше участников, используйте VPN (чтобы изменить свой IP-адрес в соответствии с вашим регионом).
