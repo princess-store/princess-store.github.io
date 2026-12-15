@@ -11,8 +11,6 @@
    "Только при установке приложений через сайт play.google.com" , далее нажмите на "обновить"
    
  <img width="1270" height="695" alt="image" src="https://github.com/user-attachments/assets/08edbee0-c3c1-4d12-8fb0-923e1eca3e97" />
-
-   
 4. Выйдите из семейной группы , если состоите в ней https://myaccount.google.com/family/details
 
 
