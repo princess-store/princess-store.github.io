@@ -1,15 +1,13 @@
 site_name: Princess Store
 site_description: Документация и инструкции Princess Store
 site_url: https://princess-store.github.io/
-repo_url: https://github.com/princess-store/princess-store.github.io
-edit_uri: edit/main/docs/
+
 
 theme:
   name: material
   language: ru
   icon:
     logo: material/crown
-    repo: material/github
   favicon: images/favicon.svg
   font: false
   palette:
