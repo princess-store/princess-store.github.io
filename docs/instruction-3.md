@@ -43,7 +43,8 @@ https://bullshit.services/g3m
  
 <video controls playsinline style="max-width:100%" src="/g3m-redeem-guide-ru-complete.mp4"></video>
 
-
+Должна быть включена двухфакторная аунтефикация как на фото:
+<img width="1280" height="693" alt="image" src="https://github.com/user-attachments/assets/cf9ebdf7-fbaa-4e41-8d70-db6f88377be0" />
 
 # Инструкция на подписки которые подключаются по CDK ключу на 1 месяц с полной гарантией:
 Мы выдаем вам сайт и CDK ключ для подключения. 
