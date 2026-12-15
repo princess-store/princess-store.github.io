@@ -38,7 +38,7 @@ https://bullshit.services/g3m
  https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en-US
  ЛИБО, на сайте https://2fa.fun/ 
  ДЛЯ ПОДКЛЮЧЕНИЯ ТРЕБУЕТСЯ именно код из 32-х знаков, а 6-ти значный код требуется для создания аунтефикатора. 
- НЕ НУЖНО СКАНИРОВАТЬ QR. НАЖМИТЕ НА "НЕТ ВОЗМОЖНОСТИ СКАНИРОВАТЬ" и появится ключ из 32-х символов, если НАДО вставить 
+ НЕ НУЖНО СКАНИРОВАТЬ QR. НАЖМИТЕ НА "НЕТ ВОЗМОЖНОСТИ СКАНИРОВАТЬ" и появится ключ из 32-х символов, его НАДО вставить 
  ЛИБО НА САЙТ, ЛИБО В ПРИЛОЖЕНИЕ
  
 <video controls playsinline style="max-width:100%" src="/g3m-redeem-guide-ru-complete.mp4"></video>
