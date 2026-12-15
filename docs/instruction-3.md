@@ -7,11 +7,11 @@
  затем прокрутите страницу вниз до раздела «Настройки» и найдите и нажмите «Закрыть профиль оплаты» 
 <img width="1641" height="959" alt="image" src="https://github.com/user-attachments/assets/dc9530b1-78b0-4143-b104-732550d1add9" />
 
-3. Перейдите в настройки Google Play https://play.google.com/settings и поставьте галочку на пункт
+2. Перейдите в настройки Google Play https://play.google.com/settings и поставьте галочку на пункт
    "Только при установке приложений через сайт play.google.com" , далее нажмите на "обновить"
    
  <img width="1270" height="695" alt="image" src="https://github.com/user-attachments/assets/08edbee0-c3c1-4d12-8fb0-923e1eca3e97" />
-4. Выйдите из семейной группы , если состоите в ней https://myaccount.google.com/family/details
+3. Выйдите из семейной группы , если состоите в ней https://myaccount.google.com/family/details
 
 
 # Инструкция на подписки которые подключаются через Login|Password|2FA
