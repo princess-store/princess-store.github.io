@@ -47,5 +47,12 @@ https://bullshit.services/g3m
 После того, как активировали ключ и у вас появилось время подключения, можете выходить из браузера. 
 Позже введете ключ заново (уже без данных) и у вас появится информация по подключению.
 
+# ДОПОЛНИТЕЛЬНОЕ ПОДКЛЮЧЕНИЕ ЧЕРЕЗ Login|PASSWORD|Резервные коды
+Переходите по ссылке https://myaccount.google.com/ в раздел Безопасность и вход и создаете резервные коды (смотри фото)
+На сайте указываете 2 резервных кода по 8 цифр , БЕЗ ПРОБЕЛА. 
+<img width="1280" height="707" alt="image" src="https://github.com/user-attachments/assets/9817a761-ce0d-4c54-9524-ab3f4c9167bb" />
+
+<img width="929" height="716" alt="image" src="https://github.com/user-attachments/assets/e268f06e-0f6d-4dab-9a45-7264edc385be" />
+
 
 
